@@ -1,0 +1,44 @@
+
+backend:
+  name: github
+  repo: CETVPhilippines/cetv-philippines-website
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "stories"
+    label: "CETV Stories"
+    folder: "content/stories"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    fields:
+      - label: "Headline"
+        name: "title"
+        widget: "string"
+
+      - label: "Publication Date"
+        name: "date"
+        widget: "datetime"
+
+      - label: "Category"
+        name: "category"
+        widget: "select"
+        options:
+          - "News"
+          - "Entertainment"
+          - "CETV Exclusives"
+          - "Events"
+
+      - label: "Featured Image"
+        name: "featured_image"
+        widget: "image"
+
+      - label: "Article Summary"
+        name: "excerpt"
+        widget: "text"
+
+      - label: "Article Content"
+        name: "body"
+        widget: "markdown"
