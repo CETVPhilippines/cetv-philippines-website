@@ -1,0 +1,295 @@
+
+/* CETV PHILIPPINES - WEBSITE 2027 */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #090909;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+    width: 100%;
+    min-height: 85px;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #111111;
+    border-bottom: 1px solid #292929;
+}
+
+.logo img {
+    display: block;
+    width: 160px;
+    height: auto;
+    object-fit: contain;
+}
+
+.logo span {
+    display: block;
+    color: #999999;
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+nav a {
+    color: #dddddd;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ed1c24;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 620px;
+    padding: 130px 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    background:
+        linear-gradient(90deg, #090909 15%, rgba(9,9,9,0.75) 65%, rgba(9,9,9,0.4)),
+        #181818;
+}
+
+.eyebrow {
+    color: #ed1c24;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    max-width: 850px;
+    font-size: clamp(38px, 6vw, 76px);
+    line-height: 1.1;
+    font-weight: 900;
+    letter-spacing: -2px;
+}
+
+.hero h1 span {
+    display: block;
+    color: #ed1c24;
+}
+
+.hero-description {
+    max-width: 550px;
+    color: #bbbbbb;
+    font-size: 17px;
+    margin-top: 25px;
+}
+
+.hero-button {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 14px 28px;
+    background-color: #ed1c24;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: background-color 0.3s;
+}
+
+.hero-button:hover {
+    background-color: #b9141b;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background-color: #111111;
+    border-top: 1px solid #292929;
+    color: #777777;
+    font-size: 12px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 520px;
+        padding: 90px 7%;
+    }
+    /* LATEST STORIES */
+
+.latest-stories {
+    padding: 90px 8%;
+    background-color: #111111;
+}
+
+.section-heading {
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-size: 36px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.stories-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.story-card {
+    background-color: #1b1b1b;
+    border: 1px solid #292929;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.story-card:hover {
+    transform: translateY(-5px);
+    border-color: #ed1c24;
+}
+
+.story-image {
+    height: 220px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;
+    padding: 18px;
+}
+
+.story-image span {
+    color: #ffffff;
+    background-color: #ed1c24;
+    padding: 6px 10px;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.story-image:first-child {
+    background-image: url("images/news.jpg");
+}
+
+.story-image.entertainment {
+    background-image: url("images/entertainment.jpg");
+}
+
+.story-image.exclusives {
+    background-image: url("images/exclusives.jpg");
+}
+
+.story-content {
+    padding: 25px;
+}
+
+.story-content h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.story-content p {
+    color: #aaaaaa;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.story-content a {
+    color: #ed1c24;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.story-content a:hover {
+    color: #ffffff;
+}
+
+/* MOBILE STORY LAYOUT */
+
+@media (max-width: 768px) {
+    .stories-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .latest-stories {
+        padding: 65px 7%;
+    }
+}
+/* ABOUT CETV */
+
+.about-section {
+    padding: 100px 12%;
+    background-color: #090909;
+    border-top: 1px solid #292929;
+}
+
+.about-section h2 {
+    font-size: clamp(32px, 5vw, 52px);
+    font-weight: 900;
+    margin-bottom: 25px;
+}
+
+.about-section > p:not(.eyebrow) {
+    max-width: 750px;
+    color: #bbbbbb;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.about-section h3 {
+    margin-top: 35px;
+    color: #ed1c24;
+    font-size: 16px;
+    letter-spacing: 2px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.about-section,
+.latest-stories,
+.hero {
+    scroll-margin-top: 20px;
+}
+.story-card:first-child .story-image {
+    background-image: url("images/news.jpg");
+}
+
+}
